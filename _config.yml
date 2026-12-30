@@ -1,0 +1,22 @@
+title: 小児薬証直訣 原文
+description: 宋の銭乙『小児薬証直訣』（閻季忠編、1119）3巻の原文と、明の薛己の注本『銭氏小児直訣』4巻、張山雷『小児薬証直訣箋正』の原文、校異・校訂・挿入の注（全635単位）。訳はまだない
+lang: ja
+has_ja: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE

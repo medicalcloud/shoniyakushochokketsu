@@ -1,0 +1,46 @@
+小児薬証直訣（銭乙）原文
+Copyright (c) 2026 Hideaki Takata
+
+1. 古典の文（Classical texts）
+
+銭乙『小児薬証直訣』の本文と閻季忠の序・劉跂の銭仲陽伝・周学海の記と注、
+薛己『銭氏小児直訣』の本文と注、四庫全書の提要、張山雷『小児薬証直訣箋正』
+（張山雷は1934年没）、照合に用いた電子テキストの文は、パブリックドメインである。
+
+The classical texts (Qian Yi's Xiao'er yaozheng zhijue with its preface,
+biography, Zhou Xuehai's notes and postface; Xue Ji's annotated edition
+Qianshi xiao'er zhijue; the Siku quanshu abstract; Zhang Shanlei's
+commentary Jianzheng; and the transcriptions used for collation) are in the
+public domain.
+
+2. このプロジェクトで新しく書いたもの（New material）
+
+校異・校訂・挿入の注の説明、YAML の情報など、このプロジェクトで
+（LLM〔Claude〕を使って）新しく作成したものは、クリエイティブ・コモンズ
+表示-継承 4.0 国際 ライセンス（CC BY-SA 4.0）で提供する。
+
+Textual notes, metadata, and other material newly created for this project
+(with the help of an LLM, Claude) are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+  https://creativecommons.org/licenses/by-sa/4.0/
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode （法的な条文 / legal code）
+
+利用するときは、出典として次を示すこと。
+When using this material, please give attribution as follows:
+
+  小児薬証直訣（銭乙）原文（Hideaki Takata）
+  https://github.com/medicalcloud/shoniyakushochokketsu
+
+改変したものを配布するときは、同じ CC BY-SA 4.0（またはその互換ライセンス）で提供すること。
+If you remix, transform, or build upon the material, you must distribute
+your contributions under the same license (CC BY-SA 4.0) or a compatible one.
+
+3. 免責（Disclaimer）
+
+注釈の説明は LLM を使って作成したものであり、誤りがありうる。
+医療上の判断の根拠にはしないこと。本資料は無保証で提供する。
+
+The notes were produced with the help of an LLM and may contain errors.
+They are not medical advice. This material is provided "as is", without
+warranty of any kind.
