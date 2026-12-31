@@ -47,7 +47,7 @@ NN/             篇
 - **底本**：中醫笈成（jicheng.tw）の電子テキスト『小兒藥證直訣』。繁体字、句読点つき。中醫笈成の記載では、底本は宋刊大字本配補の清・張氏双芙閣影鈔本（陳世傑の仿宋刊本）で、清の武英殿聚珍本『小兒藥證真訣』で校したもの。中身は周学海の刻本（周氏医学叢書）の形で、周学海の注と記がある。本文を他の資料と比べると、中医の電子テキストとして広まっている入力（殆知閣本と同じ系統）を刊本で直し、その系統で落ちていた字句（約900字）を補ったものとみられる。2026-12-24 に取得した。
 - **底本に選んだ理由**：宋本系の電子テキストの中でいちばん欠けが少なく、刊本の画像で直したとされる。
 - **底本に足りないところ（挿入）**：底本と同じ系統のテキストはどれも、銭仲陽伝の「明年、皇」の後が、周学海の記の途中「巻。夫当諸臣…」に続き、伝の後半・劉跂の署名・記の前半が落ちている。伝の後半と署名を Wikisource の下位ページ「錢仲陽傳」から補い、記の見出し「周学海記」を補った。記の前半はどの電子テキストにもない。
-- **訂正（校訂、11か所）**：字形の似た字の誤り（肝膿疱→肺膿疱、使執不生→使熱不生、玉露丸→玉露散 など）と、同じ字句が二度続く衍文2か所。箋正本の字と、文意・書の中の用例で確かめたもの。
+- **訂正（校訂、18か所）**：字形の似た字の誤り（肝膿疱→肺膿疱、使執不生→使熱不生、玉露丸→玉露散 など）と、同じ字句が二度続く衍文2か所。箋正本の字と、文意・書の中の用例で確かめたもの。このうち5か所は、刊本（起秀堂本）の画像で確かめて改めた（腎主勝脾→腎王勝脾、得消愈→得稍愈 など）。テキストで改めていた1か所は、刊本も底本と同じとわかったので底本に戻した。
 - **照合した資料**：箋正本（全文。別の入力で、入力の誤りが多い）、殆知閣本と Wikisource の本ページ（底本と同じ系統。違いはこの系統の入力の欠け・誤りで、校異に記していない）、Wikisource の下位ページ「序」「錢仲陽傳」（別の入力。違いは校異に記した）。
 
 ### 銭氏小児直訣（11〜14）
@@ -55,7 +55,7 @@ NN/             篇
 - **底本**：中醫笈成の電子テキスト『錢氏小兒直訣』。中醫笈成の記載では、底本は日本の承応3年（1654）刊本。繁体字、句読点つき。2026-12-24 に取得した。
 - **底本に選んだ理由**：明刊本を写した和刻本によるもので、句読点が付き、四庫全書本にない薬の効能の割注を残す。四庫全書本は清代の写本で、字形の書き換え・省きがある。
 - **底本に足りないところ（挿入、15か所）**：四庫全書の提要（『薛氏医案』全体の提要）を巻一の前に置いた。ほかの14か所は、目移りなどで落ちた字句を四庫本で補ったもの。
-- **訂正（校訂、93か所）**：底本の字形の似た字の誤り（九/丸、未/末、牌/脾、鹿香→麝香、日哺→日晡、黄疽→黄疸 など）で、四庫本の字で直り、文意・医学の用語で確かめられるもの。
+- **訂正（校訂、99か所）**：底本の字形の似た字の誤り（九/丸、未/末、牌/脾、鹿香→麝香、日哺→日晡、黄疽→黄疸 など）で、四庫本の字で直り、文意・医学の用語で確かめられるもの。このうち6か所は、和刻本（京大富士川文庫本）の画像で確かめて改めた（底本の文の通らない所。四庫本も刊本と同じ）。
 - **照合した資料**：四庫本（全文）。Wikisource の四庫全書本と殆知閣本の『薛氏医案』（四庫本の写し）は、四庫本の入力の誤りを確かめるのに使った（四庫本の入力だけが違う所は校異に記していない）。
 
 ### 小児薬証直訣箋正（21〜23）
@@ -65,8 +65,8 @@ NN/             篇
 ### 共通
 
 - **字の変換**：旧字・異体字を日本の新字体に直した。電子テキストが簡体字から繁体字にしたときの一対多の誤り（干/乾・余/餘・面/麵・發/髮・須/鬚・里/裏・曲/麴 など）は、別の入力（宋本系は箋正本、銭氏小児直訣は四庫本）と字が並ぶ所はその字（80か所）、並ばない所は用例を前後の文脈で見て（10か所）直した。電子テキストの誤りを直したもので、校訂には数えていない。生薬のオウバクは「黄柏」と書く。
-- **校異**：887件（箋正本 382、Wikisource の入力 8、四庫本 497）。字体・異体字・句読点だけの違いは記していない。
-- 刊本の画像（宋本系の刊本、承応本、四庫全書本など）とはまだ照合していない。
+- **校異**：863件（箋正本 375、Wikisource の入力 8、四庫本 480）。字体・異体字・句読点だけの違いは記していない。
+- **刊本の画像**：テキストだけでは決まらず刊本の画像で確かめる必要があるとした所を、宋本系は陳世傑の起秀堂本（国立公文書館内閣文庫）、銭氏小児直訣は薛己注本の和刻本（京都大学附属図書館 富士川文庫本。2か所は内閣文庫の文化2年の本も）の画像で見た。書全体を画像と照合したものではない。中醫笈成の底本の版（周学海本、承応3年刊本）の画像は使っていない。銭仲陽伝の後半と周学海の記の前半は、見た刊本の画像になく、画像では確かめていない。刊本の字で決められなかった所は底本のままにした。小児薬証直訣箋正は画像で見ていない。
 - 底本の句読点と段落の切り方は、電子テキストのもとになった近代の本の編者によるものとみられ、本文の全体に及ぶ。
 
 ## 権利とライセンス
@@ -78,4 +78,4 @@ NN/             篇
 
 ## English summary
 
-Structured edition of the *Xiao'er yaozheng zhijue* (*Direct Formulas for Medicines and Patterns in Children*, 1119, 3 juan) by Qian Yi (Song dynasty), compiled by Yan Xiaozhong, based on the Zhongyi jicheng transcription and divided into units, together with Xue Ji's rearranged and annotated version *Qianshi xiao'er zhijue* (4 juan, base: the Japanese Jōō 3 [1654] print as transcribed by Zhongyi jicheng, collated in full against the Siku quanshu manuscript) and Zhang Shanlei's commentary *Jianzheng*. 635 units in all. The missing second half of Liu Qi's biography of Qian Yi was supplied from Wikisource. Textual notes record 104 emendations, 16 supplements and 887 variants. It has not yet been checked against images of the printed editions. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Xiao'er yaozheng zhijue* (*Direct Formulas for Medicines and Patterns in Children*, 1119, 3 juan) by Qian Yi (Song dynasty), compiled by Yan Xiaozhong, based on the Zhongyi jicheng transcription and divided into units, together with Xue Ji's rearranged and annotated version *Qianshi xiao'er zhijue* (4 juan, base: the Japanese Jōō 3 [1654] print as transcribed by Zhongyi jicheng, collated in full against the Siku quanshu manuscript) and Zhang Shanlei's commentary *Jianzheng*. 635 units in all. The missing second half of Liu Qi's biography of Qian Yi was supplied from Wikisource. Textual notes record 117 emendations, 16 supplements and 863 variants. Places the electronic texts could not settle were checked against images of printed copies (the Qixiutang edition of the Song-line text in the Naikaku Bunko, National Archives of Japan, and a Japanese woodblock edition of Xue Ji's version in the Fujikawa collection of Kyoto University Library); 11 emendations are based on these images. The whole text has not been collated against images. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
